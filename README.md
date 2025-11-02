@@ -4,7 +4,7 @@
 
 ## Установка
 
-Пакет доступен через [Yarn](https://yarnpkg.com/) и [npm](https://www.npmjs.com/):
+Пакет доступен через [Yarn](https://yarnpkg.com/package?q=levis312&name=%40levis312%2Fui-typography) и [npm](https://www.npmjs.com/package/@levis312/ui-typography):
 
 ```bash
 yarn add @levis312/ui-typography
@@ -25,6 +25,9 @@ npm install @levis312/ui-typography
 ## Возможности
 
 - Простое подключение и интеграция
+
+
+
 
  
  
